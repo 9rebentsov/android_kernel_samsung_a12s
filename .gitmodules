@@ -2,3 +2,7 @@
 	path = KernelSU
 	url = git@github.com:Baka-SU/BakaSU.git
 	branch = main
+[submodule "NoMount"]
+	path = NoMount
+	url = git@github.com:maxsteeel/nomount.git
+	branch = master
